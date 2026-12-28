@@ -10,20 +10,50 @@
 
 <h2 align="center">Projects</h2>
 
-<table>
-  <tr>
-    <td width="320" align="center" valign="middle"><a href="https://github.com/mahamsultana/mahi-code"><img src="https://img.shields.io/badge/Maham%20Code-coding%20assistant-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="Maham Code" /></a></td>
-    <td valign="middle"><h3><a href="https://github.com/mahamsultana/mahi-code">Maham Code</a></h3>A coding assistant that runs as a CLI, a desktop app and a VS Code extension, all on one core. I built it to understand how these tools work under the hood.<br /><br />Python · <a href="https://github.com/mahamsultana/mahi-code">github.com/mahamsultana/mahi-code</a></td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle"><a href="https://github.com/mahamsultana/polycast"><img src="https://img.shields.io/badge/PolyCast-JSON%20to%203D%20video-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="PolyCast" /></a></td>
-    <td valign="middle"><h3><a href="https://github.com/mahamsultana/polycast">PolyCast</a></h3>Turns JSON into low-poly 3D videos with voice and lip-sync. No timeline editor. It is live on Starwish.<br /><br />JavaScript, Three.js · <a href="https://github.com/mahamsultana/polycast">github.com/mahamsultana/polycast</a></td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle"><a href="https://github.com/mahamsultana/pitviper"><img src="https://img.shields.io/badge/Pitviper-VS%20Code%20extension-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="Pitviper" /></a></td>
-    <td valign="middle"><h3><a href="https://github.com/mahamsultana/pitviper">Pitviper</a></h3>VS Code extension for Rattle and AnTT, Anthropic's tools for formally verified Rust. It shows which proof goals are still open.<br /><br />TypeScript · <a href="https://marketplace.visualstudio.com/items?itemName=MahamSultana.pitviper">VS Code Marketplace</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/mahamsultana/mahi-code"><img src="https://raw.githubusercontent.com/mahamsultana/mahi-code/main/docs/logo.svg" height="64" alt="Maham Code logo" /></a>
+</p>
+
+<h3 align="center"><a href="https://github.com/mahamsultana/mahi-code">Maham Code</a></h3>
+
+<p align="center">
+  A coding assistant that runs as a CLI, a desktop app and a VS Code extension, all on one core. I built it to understand how these tools work under the hood.<br />
+  Python · <a href="https://github.com/mahamsultana/mahi-code">github.com/mahamsultana/mahi-code</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mahamsultana/mahi-code"><img src="https://raw.githubusercontent.com/mahamsultana/mahi-code/main/docs/images/hero.png" width="720" alt="Maham Code" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mahamsultana/polycast"><img src="https://raw.githubusercontent.com/mahamsultana/polycast/main/docs/logo-light.svg" height="64" alt="PolyCast logo" /></a>
+</p>
+
+<h3 align="center"><a href="https://github.com/mahamsultana/polycast">PolyCast</a></h3>
+
+<p align="center">
+  Turns JSON into low-poly 3D videos with voice and lip-sync. No timeline editor. It is live on Starwish.<br />
+  JavaScript, Three.js · <a href="https://github.com/mahamsultana/polycast">github.com/mahamsultana/polycast</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mahamsultana/polycast"><img src="https://raw.githubusercontent.com/mahamsultana/polycast/main/docs/frames.jpg" width="720" alt="PolyCast frames" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mahamsultana/pitviper"><img src="https://raw.githubusercontent.com/mahamsultana/pitviper/main/images/icon.png" height="64" alt="Pitviper logo" /></a>
+</p>
+
+<h3 align="center"><a href="https://github.com/mahamsultana/pitviper">Pitviper</a></h3>
+
+<p align="center">
+  VS Code extension for Rattle and AnTT, Anthropic's tools for formally verified Rust. It shows which proof goals are still open.<br />
+  TypeScript · <a href="https://marketplace.visualstudio.com/items?itemName=MahamSultana.pitviper">VS Code Marketplace</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mahamsultana/pitviper"><img src="https://raw.githubusercontent.com/mahamsultana/pitviper/main/images/goals.png" width="720" alt="Pitviper goals panel" /></a>
+</p>
 
 ---
 
@@ -31,6 +61,10 @@
 
 <p align="center">
   At The Botss I work on Commify AI. It is one agent that answers for Shopify stores on WhatsApp, Instagram, Messenger and the storefront. The store syncs over Shopify OAuth, so answers come from the real catalogue and real orders, not a script. When the agent is not sure, a human takes over. There is also an image editor for store content. I did not expect to enjoy building that part, but I did.
+</p>
+
+<p align="center">
+  I also run the production backends I operate on AWS EC2, behind nginx, kept alive with pm2, with CI/CD deploys on every push to main. If it is live, I am the one who put it there and the one who gets paged when it falls over.
 </p>
 
 ---
@@ -48,7 +82,9 @@
   <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=f2d98c" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=f2d98c" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwindcss&logoColor=f2d98c" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazonwebservices&logoColor=f2d98c" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS%20EC2-111111?style=flat-square&logo=amazonec2&logoColor=f2d98c" alt="AWS EC2" />
+  <img src="https://img.shields.io/badge/nginx-111111?style=flat-square&logo=nginx&logoColor=f2d98c" alt="nginx" />
+  <img src="https://img.shields.io/badge/pm2-111111?style=flat-square&logo=pm2&logoColor=f2d98c" alt="pm2" />
   <img src="https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=f2d98c" alt="Three.js" />
 </p>
 
