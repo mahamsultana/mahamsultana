@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  I work remotely at <a href="https://github.com/The-Botss">The Botss</a>. By day I build agents for clients, mostly in the US. At night I build my own products. Two and a half years in, most of it TypeScript and Python.
+  I work remotely at <a href="https://github.com/The-Botss">The Botss</a>, where I build agents for clients, mostly in the US. Two and a half years in, most of it TypeScript and Python. The projects below are open source.
 </p>
 
 ---
@@ -13,7 +13,7 @@
 <table>
   <tr>
     <td width="320" align="center" valign="middle"><a href="https://github.com/mahamsultana/mahi-code"><img src="https://img.shields.io/badge/Maham%20Code-coding%20assistant-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="Maham Code" /></a></td>
-    <td valign="middle"><h3><a href="https://github.com/mahamsultana/mahi-code">Maham Code</a></h3>My own coding assistant. It runs as a CLI, a desktop app and a VS Code extension, all on one core. I built it to understand how these tools work under the hood.<br /><br />Python · <a href="https://github.com/mahamsultana/mahi-code">github.com/mahamsultana/mahi-code</a></td>
+    <td valign="middle"><h3><a href="https://github.com/mahamsultana/mahi-code">Maham Code</a></h3>A coding assistant that runs as a CLI, a desktop app and a VS Code extension, all on one core. I built it to understand how these tools work under the hood.<br /><br />Python · <a href="https://github.com/mahamsultana/mahi-code">github.com/mahamsultana/mahi-code</a></td>
   </tr>
   <tr>
     <td width="320" align="center" valign="middle"><a href="https://github.com/mahamsultana/polycast"><img src="https://img.shields.io/badge/PolyCast-JSON%20to%203D%20video-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="PolyCast" /></a></td>
@@ -22,14 +22,6 @@
   <tr>
     <td width="320" align="center" valign="middle"><a href="https://github.com/mahamsultana/pitviper"><img src="https://img.shields.io/badge/Pitviper-VS%20Code%20extension-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="Pitviper" /></a></td>
     <td valign="middle"><h3><a href="https://github.com/mahamsultana/pitviper">Pitviper</a></h3>VS Code extension for Rattle and AnTT, Anthropic's tools for formally verified Rust. It shows which proof goals are still open.<br /><br />TypeScript · <a href="https://marketplace.visualstudio.com/items?itemName=MahamSultana.pitviper">VS Code Marketplace</a></td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle"><a href="https://linkinrepo.themoonscribe.com"><img src="https://img.shields.io/badge/LinkInRepo-free%20AI%20skills-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="LinkInRepo" /></a></td>
-    <td valign="middle"><h3><a href="https://linkinrepo.themoonscribe.com">LinkInRepo</a></h3>A shelf of free AI skills. No signup. Just take what you need.<br /><br />Live · <a href="https://linkinrepo.themoonscribe.com">linkinrepo.themoonscribe.com</a></td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle"><a href="https://themoonscribe.com"><img src="https://img.shields.io/badge/Moonscribe-read%20it%2C%20hear%20it-111111?style=for-the-badge&labelColor=8a6d1f" width="300" alt="Moonscribe" /></a></td>
-    <td valign="middle"><h3><a href="https://themoonscribe.com">Moonscribe</a></h3>Dark, paranormal and suspense romance. Read it, hear it, write it. Launching 1 January 2027.<br /><br />Launching soon · <a href="https://themoonscribe.com">themoonscribe.com</a></td>
   </tr>
 </table>
 
@@ -81,7 +73,6 @@
 <p align="center">
   <a href="https://www.mahamsultana.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-mahamsultana.is--a.dev-111111?style=for-the-badge&labelColor=8a6d1f" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mahamsultana"><img src="https://img.shields.io/badge/LinkedIn-in%2Fmahamsultana-111111?style=for-the-badge&logo=linkedin&logoColor=f2d98c&labelColor=8a6d1f" alt="LinkedIn" /></a>
-  <a href="https://themoonscribe.com"><img src="https://img.shields.io/badge/Moonscribe-themoonscribe.com-111111?style=for-the-badge&labelColor=8a6d1f" alt="Moonscribe" /></a>
   <a href="https://x.com/maham_162"><img src="https://img.shields.io/badge/X-%40maham__162-111111?style=for-the-badge&logo=x&logoColor=f2d98c&labelColor=8a6d1f" alt="X" /></a>
 </p>
 
