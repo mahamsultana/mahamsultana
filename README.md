@@ -78,14 +78,8 @@
   <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=f2d98c" alt="Next.js" />
   <img src="https://img.shields.io/badge/NestJS-111111?style=flat-square&logo=nestjs&logoColor=f2d98c" alt="NestJS" />
   <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=f2d98c" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=f2d98c" alt="FastAPI" />
   <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=f2d98c" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=f2d98c" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwindcss&logoColor=f2d98c" alt="Tailwind" />
   <img src="https://img.shields.io/badge/AWS%20EC2-111111?style=flat-square&logo=amazonec2&logoColor=f2d98c" alt="AWS EC2" />
-  <img src="https://img.shields.io/badge/nginx-111111?style=flat-square&logo=nginx&logoColor=f2d98c" alt="nginx" />
-  <img src="https://img.shields.io/badge/pm2-111111?style=flat-square&logo=pm2&logoColor=f2d98c" alt="pm2" />
-  <img src="https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=f2d98c" alt="Three.js" />
 </p>
 
 <p align="center">
@@ -93,11 +87,6 @@
   <img src="https://img.shields.io/badge/LangChain-111111?style=flat-square&logo=langchain&logoColor=f2d98c" alt="LangChain" />
   <img src="https://img.shields.io/badge/Shopify-111111?style=flat-square&logo=shopify&logoColor=f2d98c" alt="Shopify" />
   <img src="https://img.shields.io/badge/WhatsApp-111111?style=flat-square&logo=whatsapp&logoColor=f2d98c" alt="WhatsApp" />
-  <img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=f2d98c" alt="Instagram" />
-  <img src="https://img.shields.io/badge/Messenger-111111?style=flat-square&logo=messenger&logoColor=f2d98c" alt="Messenger" />
-  <img src="https://img.shields.io/badge/VS%20Code-111111?style=flat-square&logo=visualstudiocode&logoColor=f2d98c" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=f2d98c" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=f2d98c" alt="GitHub" />
 </p>
 
 <p align="center">
@@ -113,7 +102,7 @@
 </p>
 
 <p align="center">
-  The portfolio is run by Jarvis. Ask him about my work, he knows it better than this page does.
+  The portfolio is run by Jarvis. Ask it about my work, it knows it better than this page does.
 </p>
 
 <p align="center">
